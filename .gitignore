@@ -4,3 +4,8 @@
 *.key
 secrets/
 *.token
+
+# build artifacts
+*.o
+test_correctness
+bench_attn
